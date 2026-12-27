@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>언더유플렉스 예약</title>
+<meta name="claude:search" content="매주 금요일 한 시간씩 누구나 신청할 수 있는 오픈 DJ 부스 언더유플렉스의 예약 안내 페이지. 운영 시간, 첫 운영일, 금요일 타임테이블, 신청 방법을 보여 주고 신청 폼으로 가는 예약 버튼이 있다. 스트로베리 레드 바탕에 도트로 찍은 굵은 로고 글씨, 턴테이블 앞에서 디제잉하는 사람 일러스트, 소용돌이 레코드 그래픽을 쓴 팝 포스터 스타일의 행사 랜딩페이지.">
+<meta name="description" content="매주 금요일 18:00–22:00, 현대백화점 신촌점 U-PLEX 지하 2층 매트블랙 앞 DJ 부스를 한 시간씩 누구나 예약 신청할 수 있어요.">
+<meta property="og:title" content="언더유플렉스 · 금요일 오픈 DJ 부스">
+<meta property="og:description" content="매주 금요일 18:00–22:00, U-PLEX 지하 2층 매트블랙 앞. 한 시간씩 누구나 예약 신청.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#ED254E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22%3E%3Ccircle cx=%2232%22 cy=%2232%22 r=%2230%22 fill=%22%23011936%22/%3E%3Ccircle cx=%2232%22 cy=%2232%22 r=%2211%22 fill=%22%23ED254E%22/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Black+Han+Sans&family=Noto+Sans+KR:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--s:#ED254E;--n:#011936;--y:#FFE14D;--w:#ffffff;--mute:#c9d1dd}
+:root[data-theme=light],:root[data-theme=dark]{color-scheme:light}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:24px}
+body{margin:0;background:var(--s);color:var(--n);font:16px/1.6 "Noto Sans KR",system-ui,sans-serif;overflow-x:clip;word-break:keep-all}
+.band{padding-block:clamp(36px,6vw,96px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto;position:relative}
+.a{font-family:"Archivo Black","Black Han Sans",Impact,sans-serif;font-weight:400;line-height:.9;letter-spacing:0}
+h2{font-family:"Black Han Sans","Noto Sans KR",sans-serif;font-weight:400;font-size:clamp(32px,5.5vw,54px);line-height:1.05;margin:0 0 28px}
+p{margin:0 0 12px;max-width:34em}
+.dots{background:radial-gradient(circle,currentColor 44%,transparent 49%) 0 0/.075em .075em;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+
+header{background:var(--s);overflow:hidden}
+.top{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 20px;font-weight:700;font-size:15px;border-bottom:3px solid var(--n);padding-bottom:12px;margin-bottom:clamp(20px,4vw,40px)}
+.hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:center}
+.logo{margin:0;font-family:"Black Han Sans","Noto Sans KR",sans-serif;font-weight:400;line-height:1;font-size:clamp(60px,10.5vw,128px);color:var(--n)}
+.logo span{display:block}
+.the{display:inline-block;margin-top:14px;background:var(--n);color:var(--w);font-family:"Black Han Sans",sans-serif;font-size:clamp(18px,2.2vw,26px);padding:6px 14px 4px}
+h1{font-family:"Black Han Sans","Noto Sans KR",sans-serif;font-weight:400;font-size:clamp(28px,3.8vw,44px);line-height:1.1;margin:24px 0 12px}
+.lead{font-size:17px}
+.art svg{width:100%;height:auto;display:block}
+
+.cta{display:inline-flex;align-items:center;justify-content:center;min-height:60px;padding:0 36px;border-radius:999px;background:var(--n);color:var(--w);font-family:"Black Han Sans",sans-serif;font-size:22px;text-decoration:none;border:0;margin-top:14px}
+.cta:hover{background:#0b2c55}
+.cta:focus-visible{outline:3px solid var(--y);outline-offset:4px}
+.cta[aria-disabled=true]{background:transparent;color:var(--n);box-shadow:inset 0 0 0 3px var(--n);cursor:default}
+.note{font-size:14px;margin-top:10px;font-weight:700}
+
+.navy{background:var(--n);color:var(--w)}
+.strip{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:8px 32px}
+.strip .l{font-family:"Black Han Sans",sans-serif;font-size:clamp(22px,3vw,30px);color:var(--y)}
+.strip .d{font-size:clamp(60px,12vw,150px);color:var(--s)}
+
+.facts{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-top:3px solid var(--w);margin-top:clamp(28px,5vw,64px)}
+.facts div{padding:20px 16px 0 0}
+.facts div+div{padding-left:16px;border-left:1px solid #1d3557}
+.facts span{display:block;font-weight:700;color:var(--mute);font-size:14px}
+.facts b{display:block;font-family:"Black Han Sans",sans-serif;font-weight:400;font-size:clamp(24px,3.2vw,36px);line-height:1.15;margin-top:6px}
+
+.tt{background:var(--w)}
+.row{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:20px;padding:16px 0;border-bottom:2px solid var(--n)}
+.row:first-child{border-top:6px solid var(--n)}
+.row .t{font-size:clamp(40px,8vw,96px);color:var(--n)}
+.row .t i{font-style:normal;color:var(--s)}
+.row .bar{height:14px;border-radius:7px;background:radial-gradient(circle,var(--s) 40%,transparent 46%) 0 0/14px 14px}
+.row .x{font-family:"Black Han Sans",sans-serif;font-size:clamp(16px,2vw,22px);background:var(--y);padding:4px 12px;border-radius:999px}
+.empty{border:2px dashed var(--n);padding:28px;font-weight:700}
+
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,3vw,40px)}
+.step{background:var(--w);border-radius:24px;padding:24px}
+.step .n{display:block;font-size:clamp(72px,10vw,120px);color:var(--s)}
+.step b{display:block;font-family:"Black Han Sans",sans-serif;font-weight:400;font-size:26px;margin:10px 0 6px}
+.who ul{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.who li{border-top:6px solid var(--y);padding-top:14px}
+.who li b{display:block;font-family:"Black Han Sans",sans-serif;font-weight:400;font-size:28px;line-height:1.15;margin-bottom:6px;color:var(--w)}
+.who li span{color:var(--mute)}
+
+.end{text-align:center}
+.end .big{display:block;font-size:clamp(56px,14vw,180px);color:var(--n)}
+.end h2{margin:20px auto 8px}
+.end p{margin:0 auto 4px}
+.chips{background:var(--n);padding:12px max(5vw,16px);overflow-x:auto;white-space:nowrap}
+.chips a{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;margin-right:8px;border-radius:999px;background:#0b2c55;color:var(--w);text-decoration:none;font-weight:700;font-size:15px}
+.chips a:hover,.chips a:focus-visible{background:var(--s);outline:none}
+@media(min-width:900px){.chips{position:sticky;top:0;z-index:5}}
+.intro{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,3vw,40px);margin-top:32px}
+.intro p{font-size:18px;color:var(--w);border-left:4px solid var(--s);padding-left:14px;margin:0}
+.faq details{background:var(--w);border-radius:18px;margin-bottom:12px;padding:0 22px}
+.faq summary{min-height:64px;display:flex;align-items:center;justify-content:space-between;gap:16px;cursor:pointer;font-family:"Black Han Sans",sans-serif;font-size:22px;list-style:none}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-family:"Archivo Black",sans-serif;color:var(--s);font-size:28px}
+.faq details[open] summary::after{content:"–"}
+.faq details p{margin:0 0 20px;font-size:17px}
+.loc{background:var(--w)}
+.loc .addr{font-family:"Black Han Sans",sans-serif;font-size:clamp(26px,4vw,40px);line-height:1.2;margin:0 0 20px}
+.maps{display:flex;flex-wrap:wrap;gap:12px}
+.maps a{display:inline-flex;align-items:center;min-height:52px;padding:0 24px;border-radius:999px;border:3px solid var(--n);color:var(--n);font-weight:700;text-decoration:none}
+.maps a:hover{background:var(--n);color:var(--w)}
+footer{background:var(--n);color:var(--mute);padding:24px 16px 40px;text-align:center;font-size:13px}
+
+@media(max-width:760px){
+ .hero{grid-template-columns:minmax(0,1fr)}
+ .art{max-width:480px}
+ .facts{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .facts div{padding-bottom:20px}
+ .facts div:nth-child(3){padding-left:0;border-left:0}
+ .row{grid-template-columns:minmax(0,1fr) auto}
+ .row .bar{display:none}
+ .row{grid-template-columns:minmax(0,1fr);gap:6px}
+ .row .t{font-size:clamp(30px,9vw,56px)}
+ .row .x{justify-self:start}
+ .steps,.who ul,.intro{grid-template-columns:minmax(0,1fr)}
+ .cta{width:100%}
+}
+@media(prefers-reduced-motion:no-preference){.spin{transform-origin:300px 300px;animation:r 14s linear infinite}@keyframes r{to{transform:rotate(360deg)}}}
+</style>
+</head>
+<body>
+<header class="band">
+ <div class="wrap">
+  <div class="top"><span>현대백화점 신촌점 지하 2층 · 매트블랙 앞</span><span>OPEN DJ BOOTH · 매주 금요일</span></div>
+  <div class="hero">
+   <div>
+    <p class="logo dots" aria-label="언더유플렉스"><span>언더</span><span>유플렉스</span></p>
+    <span class="the">금요일 오픈 DJ 부스</span>
+    <h1>금요일 저녁, 이 부스에서 한 시간 플레이하세요</h1>
+    <p class="lead">매주 금요일 한 시간씩 누구나 신청할 수 있어요. 장르도 경력도 묻지 않아요.</p>
+    <a class="cta" id="cta1" href="#" aria-disabled="true">신청 폼 곧 열려요</a>
+    <div class="note" id="note">신청은 1분 정도 걸려요.</div>
+   </div>
+   <div class="art" aria-hidden="true">
+    <svg viewBox="0 0 600 600">
+     <defs><clipPath id="c"><circle cx="300" cy="300" r="290"/></clipPath></defs>
+     <g clip-path="url(#c)">
+      <circle cx="300" cy="300" r="290" fill="#ffffff"/>
+      <g class="spin" fill="none" stroke="#011936" stroke-width="16">
+       <path d="M300 300m-20 0a20 20 0 0 1 40 0a40 40 0 0 1-80 0a60 60 0 0 1 120 0a80 80 0 0 1-160 0a100 100 0 0 1 200 0a120 120 0 0 1-240 0a140 140 0 0 1 280 0a160 160 0 0 1-320 0a180 180 0 0 1 360 0a200 200 0 0 1-400 0a220 220 0 0 1 440 0a240 240 0 0 1-480 0a260 260 0 0 1 520 0a280 280 0 0 1-560 0a300 300 0 0 1 600 0"/>
+      </g>
+      <path d="M40 120c120-60 260-70 380-10" stroke="#FFE14D" stroke-width="34" fill="none" stroke-linecap="round"/>
+      <path d="M560 230c-60-50-140-70-220-56" stroke="#FFE14D" stroke-width="22" fill="none" stroke-linecap="round"/>
+     </g>
+     <circle cx="300" cy="300" r="290" fill="none" stroke="#011936" stroke-width="6"/>
+     <g fill="#ED254E" stroke="#011936" stroke-width="6" stroke-linejoin="round">
+      <path d="M205 300c10-40 50-58 95-58s85 18 95 58l30 140H175z"/>
+      <path d="M215 320c-30 30-50 80-52 120l40 6c4-34 18-70 40-92z"/>
+      <path d="M385 320c30-20 52-80 66-140l-38-12c-12 46-28 92-52 110z"/>
+      <circle cx="300" cy="190" r="56"/>
+     </g>
+     <path d="M248 172c6-44 98-48 108 0" fill="#011936"/>
+     <path d="M232 196c-6-70 142-76 136 0" fill="none" stroke="#011936" stroke-width="12" stroke-linecap="round"/>
+     <rect x="220" y="182" width="24" height="44" rx="10" fill="#FFE14D" stroke="#011936" stroke-width="6"/>
+     <rect x="356" y="182" width="24" height="44" rx="10" fill="#FFE14D" stroke="#011936" stroke-width="6"/>
+     <circle cx="432" cy="160" r="20" fill="#ED254E" stroke="#011936" stroke-width="6"/>
+     <g stroke="#011936" stroke-width="6" stroke-linejoin="round">
+      <path d="M90 440h420l-20 80H110z" fill="#011936"/>
+      <ellipse cx="200" cy="450" rx="78" ry="16" fill="#ffffff"/>
+      <ellipse cx="400" cy="450" rx="78" ry="16" fill="#ffffff"/>
+      <ellipse cx="200" cy="450" rx="22" ry="5" fill="#ED254E" stroke-width="3"/>
+      <ellipse cx="400" cy="450" rx="22" ry="5" fill="#FFE14D" stroke-width="3"/>
+     </g>
+     <circle cx="186" cy="446" r="16" fill="#ED254E" stroke="#011936" stroke-width="6"/>
+     <g fill="#FFE14D"><rect x="280" y="478" width="10" height="26" rx="3"/><rect x="300" y="470" width="10" height="34" rx="3"/><rect x="320" y="482" width="10" height="22" rx="3"/></g>
+     <path d="M520 360l14 30 32 4-24 22 6 32-28-16-28 16 6-32-24-22 32-4z" fill="#FFE14D" stroke="#011936" stroke-width="5" stroke-linejoin="round"/>
+     <path d="M70 300l10 22 24 3-18 16 5 24-21-12-21 12 5-24-18-16 24-3z" fill="#ED254E" stroke="#011936" stroke-width="5" stroke-linejoin="round"/>
+    </svg>
+   </div>
+  </div>
+ </div>
+</header>
+
+<nav class="chips" aria-label="섹션 바로가기"><a href="#info">운영 정보</a><a href="#time">타임테이블</a><a href="#how">신청 방법</a><a href="#faq">자주 묻는 질문</a><a href="#map">위치</a></nav>
+
+<section class="band navy" id="info" aria-live="polite">
+ <div class="wrap">
+  <div class="strip"><span class="l" id="nextlabel">다음 운영일</span><span class="d a" id="next">SOON</span></div>
+  <div class="facts">
+   <div><span>언제</span><b>매주 금요일</b></div>
+   <div><span>운영 시간</span><b id="hours">확정 후 안내</b></div>
+   <div><span>한 팀당</span><b>1시간</b></div>
+   <div><span>신청 대상</span><b>누구나</b></div>
+  </div>
+  <div class="intro">
+   <p>U-PLEX 지하 2층, 매트블랙 앞에 있는 DJ 부스예요.</p>
+   <p>금요일 저녁마다 한 시간씩, 신청한 사람이 직접 음악을 틀어요.</p>
+   <p>처음이든 활동 중이든, 장르와 경력은 묻지 않아요.</p>
+  </div>
+ </div>
+</section>
+
+<section class="band tt" id="time">
+ <div class="wrap">
+  <h2>금요일 타임테이블</h2>
+  <div id="slots"></div>
+ </div>
+</section>
+
+<section class="band" id="how">
+ <div class="wrap">
+  <h2>신청은 이렇게</h2>
+  <div class="steps">
+   <div class="step"><span class="n a">1</span><b>신청 폼 작성</b><p>이름, 연락처, 장르, 원하는 금요일과 시간대를 적어 주세요.</p></div>
+   <div class="step"><span class="n a">2</span><b>확정 연락</b><p>신청 내용을 확인한 뒤 적어 주신 연락처로 확정 여부를 알려 드려요.</p></div>
+   <div class="step"><span class="n a">3</span><b>금요일에 플레이</b><p>정해진 시간에 부스로 와서 한 시간 동안 플레이하면 돼요.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="band navy who">
+ <div class="wrap">
+  <h2>이런 분이라면 환영해요</h2>
+  <ul>
+   <li><b>처음 서 보는 분</b><span>집에서만 틀어 봤다면 첫 무대로 딱 좋아요.</span></li>
+   <li><b>활동 중인 DJ</b><span>믹스셋이나 인스타그램 계정을 함께 적어 주세요.</span></li>
+   <li><b>B2B로 함께하는 팀</b><span>둘 이상이 한 시간을 나눠 플레이해도 돼요.</span></li>
+  </ul>
+ </div>
+</section>
+
+<section class="band faq" id="faq">
+ <div class="wrap">
+  <h2>자주 묻는 질문</h2>
+  <details><summary>장비를 가져가야 하나요?</summary><p>개인 장비(컨트롤러, 노트북 등)를 가져와도 돼요. 신청할 때 지참 여부를 적어 주세요. 부스에 준비된 장비는 확정되면 이 페이지에 안내할게요.</p></details>
+  <details><summary>둘이 같이 해도 되나요?</summary><p>네, 둘 이상이 한 시간을 나눠 B2B로 플레이해도 돼요. 신청할 때 인원을 함께 적어 주세요.</p></details>
+  <details><summary>장르 제한이 있나요?</summary><p>없어요. 하우스, 힙합, K팝 등 원하는 음악을 틀면 돼요.</p></details>
+  <details><summary>나이 제한이 있나요?</summary><p>만 14세 이상이면 누구나 신청할 수 있어요.</p></details>
+  <details><summary>신청하면 바로 확정되나요?</summary><p>신청 내용을 확인한 뒤 적어 주신 연락처로 확정 여부를 알려 드려요. 신청자가 많으면 시간대가 조정될 수 있어요.</p></details>
+ </div>
+</section>
+
+<section class="band loc" id="map">
+ <div class="wrap">
+  <h2>찾아오는 길</h2>
+  <p class="addr">현대백화점 신촌점 U-PLEX 지하 2층<br>매트블랙 앞 DJ 부스</p>
+  <div class="maps">
+   <a href="https://map.naver.com/p/search/%ED%98%84%EB%8C%80%EB%B0%B1%ED%99%94%EC%A0%90%20%EC%8B%A0%EC%B4%8C%EC%A0%90%20U-PLEX" target="_blank" rel="noopener">네이버 지도</a>
+   <a href="https://map.kakao.com/?q=%ED%98%84%EB%8C%80%EB%B0%B1%ED%99%94%EC%A0%90%20%EC%8B%A0%EC%B4%8C%EC%A0%90%20U-PLEX" target="_blank" rel="noopener">카카오맵</a>
+  </div>
+ </div>
+</section>
+
+<section class="band end">
+ <div class="wrap">
+  <span class="big a dots" aria-hidden="true">YOUR SET</span>
+  <h2>이번 금요일, 부스에 서 볼래요?</h2>
+  <p>신청자가 많으면 시간대가 조정될 수 있어요.</p>
+  <a class="cta" id="cta2" href="#" aria-disabled="true">신청 폼 곧 열려요</a>
+ </div>
+</section>
+
+<footer>언더유플렉스 · 신촌점 지하 2층 매트블랙 앞 · 매주 금요일</footer>
+
+<script>
+{
+ // 여기 네 값만 채우면 페이지가 바뀌어요. start는 "2027-01-09", open/close는 "18:00" 형식.
+ const C = {form: "", start: "2027-01-08", open: "18:00", close: "22:00"};
+
+ const $ = id => document.getElementById(id);
+ const pad = n => String(n).padStart(2, "0");
+ const today = new Date(); today.setHours(0,0,0,0);
+
+ const ok = /^https:\/\//.test(C.form);
+ for (const a of [$("cta1"), $("cta2")]) {
+  if (ok) { a.href = C.form; a.removeAttribute("aria-disabled"); a.target = "_blank"; a.rel = "noopener"; a.textContent = "예약 신청하기"; }
+  else a.addEventListener("click", e => e.preventDefault());
+ }
+ if (!ok) $("note").textContent = "신청 폼은 곧 이 버튼에 연결돼요.";
+
+ const toMin = s => { const m = /^(\d{1,2}):(\d{2})$/.exec(s || ""); return m ? +m[1]*60 + +m[2] : null; };
+ const fmt = m => pad(Math.floor(m/60) % 24) + ":" + pad(m % 60);
+ const o = toMin(C.open), c0 = toMin(C.close);
+ if (o !== null && c0 !== null) {
+  const c = c0 <= o ? c0 + 1440 : c0;
+  $("hours").textContent = fmt(o) + " – " + fmt(c);
+  const list = [];
+  for (let t = o; t + 60 <= c; t += 60) list.push(t);
+  $("slots").innerHTML = list.map(t => `<div class="row"><span class="t a">${fmt(t)} <i>–</i> ${fmt(t+60)}</span><span class="bar"></span><span class="x">신청 받는 중</span></div>`).join("");
+ } else {
+  $("slots").innerHTML = '<div class="empty">운영 시간이 정해지면 한 시간 단위 타임테이블이 여기에 열려요.</div>';
+ }
+
+ const sm = /^(\d{4})-(\d{2})-(\d{2})$/.exec(C.start);
+ if (sm) {
+  const s = new Date(+sm[1], +sm[2]-1, +sm[3]);
+  const d = new Date(Math.max(s, today));
+  while (d.getDay() !== 5) d.setDate(d.getDate() + 1);
+  const first = d.getTime() === s.getTime() || today < s;
+  $("nextlabel").textContent = first ? "첫 운영일" : "다음 운영일";
+  $("next").textContent = `${d.getMonth()+1}.${d.getDate()} FRI`;
+ }
+}
+</script>
+</body>
+</html>
