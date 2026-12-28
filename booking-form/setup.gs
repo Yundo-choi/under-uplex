@@ -70,8 +70,9 @@ function setup() {
   form.addCheckboxItem().setTitle('플레이 장르')
     .setChoiceValues(['하우스', '테크노', '힙합', 'R&B', 'K팝', '디스코·펑크']).showOtherOption(true).setRequired(true);
   form.addTextItem().setTitle('인스타그램 계정').setHelpText('@ 포함, 선택');
-  form.addMultipleChoiceItem().setTitle('개인 장비를 가져오나요?')
-    .setChoiceValues(['네', '아니요', '상의가 필요해요']).setRequired(true);
+  form.addMultipleChoiceItem().setTitle('음원은 어떻게 가져오나요?')
+    .setHelpText('부스에 Pioneer DJ XDJ-RX3와 VM-80 스피커가 있어요. 헤드폰(이어폰), USB, 노트북 연결 포트 등은 직접 챙겨 와 주세요.')
+    .setChoiceValues(['USB', '노트북 연결', '아직 모르겠어요']).setRequired(true);
   form.addCheckboxItem().setTitle('나이 확인').setChoiceValues(['만 14세 이상이에요']).setRequired(true);
   form.addCheckboxItem().setTitle('개인정보 수집·이용 동의').setHelpText(PRIVACY)
     .setChoiceValues(['동의합니다']).setRequired(true);
