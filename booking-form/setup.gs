@@ -22,7 +22,7 @@ const PRIVACY = [
   '1. 수집 항목: 이름, DJ 활동명, 연락처, 소속, 인스타그램 계정',
   '2. 수집·이용 목적: DJ 부스 예약 확인과 일정 안내 연락',
   '3. 보유·이용 기간: DJ 부스 운영 종료 후 지체 없이 파기',
-  '4. 동의를 거부할 수 있으며, 거부하시면 예약 신청이 어려워요.',
+  '4. 동의 거부 시 예약 신청 불가',
 ].join('\n');
 
 function allSlots() {
@@ -49,32 +49,32 @@ function setup() {
 
   const form = FormApp.create(CONFIG.title);
   form.setDescription(
-    '매주 금요일 17:30–20:30, 현대백화점 신촌점 U-PLEX 지하 2층 매트블랙 앞 DJ 부스를 한 시간씩 예약해요.\n' +
-    '목록에는 아직 비어 있는 시간만 보여요. 먼저 신청한 사람이 그 시간을 써요.\n' +
-    '공연 10분 전까지 부스에 도착해 현장에서 장비 사용 서약서를 작성해 주셔야 해요.'
+    '매주 금요일 17:30–20:30\n' +
+    '현대백화점 신촌점 U-PLEX 지하 2층 매트블랙 앞\n' +
+    '1팀 60분 · 선착순'
   );
-  form.setConfirmationMessage('예약이 접수됐어요. 고른 금요일, 공연 10분 전까지 매트블랙 앞 DJ 부스로 와 주세요. 현장에서 장비 사용 서약서를 작성해 주셔야 해요.');
+  form.setConfirmationMessage('예약이 완료되었습니다. 공연 10분 전까지 도착 후 현장에서 장비 사용 서약서를 작성합니다.');
   form.setCollectEmail(false);
   form.setAllowResponseEdits(false);
   form.setShowLinkToRespondAgain(false);
 
-  form.addListItem().setTitle(SLOT_TITLE).setHelpText('비어 있는 시간만 보여요.')
+  form.addListItem().setTitle(SLOT_TITLE)
     .setChoiceValues(allSlots().map(s => s.label)).setRequired(true);
   form.addTextItem().setTitle('이름').setRequired(true);
-  form.addTextItem().setTitle('DJ 활동명').setHelpText('없으면 비워 두세요.');
-  form.addTextItem().setTitle('연락처').setHelpText('휴대폰 번호, 숫자만 적어 주세요.').setRequired(true)
+  form.addTextItem().setTitle('DJ 활동명');
+  form.addTextItem().setTitle('연락처').setHelpText('숫자만 입력').setRequired(true)
     .setValidation(FormApp.createTextValidation()
-      .setHelpText('010으로 시작하는 숫자만 적어 주세요.')
+      .setHelpText('010으로 시작하는 숫자만 입력')
       .requireTextMatchesPattern('^01[0-9]{8,9}$').build());
-  form.addTextItem().setTitle('소속').setHelpText('학교·회사·크루 등, 없으면 "개인"').setRequired(true);
-  form.addMultipleChoiceItem().setTitle('함께하는 인원').setChoiceValues(['1명', '2명 (B2B)']).setRequired(true);
+  form.addTextItem().setTitle('소속').setHelpText('학교 / 회사 / 크루 (없으면 개인)').setRequired(true);
+  form.addMultipleChoiceItem().setTitle('인원').setChoiceValues(['1명', '2명 (B2B)']).setRequired(true);
   form.addCheckboxItem().setTitle('플레이 장르')
     .setChoiceValues(['하우스', '테크노', '힙합', 'R&B', 'K팝', '디스코·펑크']).showOtherOption(true).setRequired(true);
-  form.addTextItem().setTitle('인스타그램 계정').setHelpText('@ 포함, 선택');
-  form.addMultipleChoiceItem().setTitle('음원은 어떻게 가져오나요?')
-    .setHelpText('부스에 Pioneer DJ XDJ-RX3와 VM-80 스피커가 있어요. 헤드폰(이어폰), USB, 노트북 연결 포트 등은 직접 챙겨 와 주셔야 해요.')
+  form.addTextItem().setTitle('인스타그램 계정');
+  form.addMultipleChoiceItem().setTitle('음원 준비 방식')
+    .setHelpText('비치 장비: Pioneer DJ XDJ-RX3, VM-80 스피커 / 헤드폰(이어폰), USB, 노트북 연결 포트 등 개별 지참')
     .setChoiceValues(['USB', '노트북 연결', '아직 모르겠어요']).setRequired(true);
-  form.addCheckboxItem().setTitle('나이 확인').setChoiceValues(['만 14세 이상이에요']).setRequired(true);
+  form.addCheckboxItem().setTitle('나이 확인').setChoiceValues(['만 14세 이상']).setRequired(true);
   form.addCheckboxItem().setTitle('개인정보 수집·이용 동의').setHelpText(PRIVACY)
     .setChoiceValues(['동의합니다']).setRequired(true);
   form.addParagraphTextItem().setTitle('하고 싶은 말');
