@@ -50,9 +50,10 @@ function setup() {
   const form = FormApp.create(CONFIG.title);
   form.setDescription(
     '매주 금요일 17:30–20:30, 현대백화점 신촌점 U-PLEX 지하 2층 매트블랙 앞 DJ 부스를 한 시간씩 예약해요.\n' +
-    '목록에는 아직 비어 있는 시간만 보여요. 먼저 신청한 사람이 그 시간을 써요.'
+    '목록에는 아직 비어 있는 시간만 보여요. 먼저 신청한 사람이 그 시간을 써요.\n' +
+    '공연 10분 전까지 부스에 도착해 현장에서 장비 사용 서약서를 작성해 주셔야 해요.'
   );
-  form.setConfirmationMessage('예약이 접수됐어요. 고른 금요일, 고른 시간에 매트블랙 앞 DJ 부스로 와 주세요.');
+  form.setConfirmationMessage('예약이 접수됐어요. 고른 금요일, 공연 10분 전까지 매트블랙 앞 DJ 부스로 와 주세요. 현장에서 장비 사용 서약서를 작성해 주셔야 해요.');
   form.setCollectEmail(false);
   form.setAllowResponseEdits(false);
   form.setShowLinkToRespondAgain(false);
