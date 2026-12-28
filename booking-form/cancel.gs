@@ -49,10 +49,9 @@ function setupCancel() {
 
   // 예약 폼 확인 메시지에 취소 주소 한 줄 추가
   const { form } = handles();
-  form.setConfirmationMessage(
-    '예약이 완료되었습니다. 공연 10분 전까지 도착 후 현장에서 장비 사용 서약서를 작성합니다.\n' +
-    '예약 취소: ' + url
-  );
+  const base = String(form.getConfirmationMessage() || '예약이 완료되었습니다.')
+    .split('\n').filter(l => l.indexOf('예약 취소:') !== 0).join('\n');
+  form.setConfirmationMessage(base + '\n예약 취소: ' + url);
 
   Logger.log('취소 폼 (공유용): ' + url);
 }
