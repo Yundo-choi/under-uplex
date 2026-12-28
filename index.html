@@ -195,7 +195,7 @@ footer{background:var(--deep);color:var(--mute);padding:28px 20px 40px;text-alig
    <li><div><b>정보 입력하기</b><p>이름과 연락처 등 필요한 정보를 적어요.</p></div></li>
    <li><div><b>금요일에 플레이하기</b><p>예약한 시간에 부스로 와서 한 시간 동안 틀면 돼요.</p></div></li>
   </ol>
-  <p class="after">예약 확인과 취소도 예약 페이지에서 할 수 있어요.</p>
+  <p class="after">한 번 예약된 시간은 목록에서 빠져요. 먼저 신청한 사람이 그 시간을 써요.</p>
  </div>
 </section>
 
@@ -232,7 +232,7 @@ footer{background:var(--deep);color:var(--mute);padding:28px 20px 40px;text-alig
 <script>
 {
  // 여기 한 줄만 바꾸면 페이지가 바뀌어요. form: 예약 페이지 주소, start: 첫 운영일, open/close: 운영 시각.
- const C = {form: "https://script.google.com/macros/s/AKfycbyVgZGkvqEUuMCC8RmuIU1VvqSGCV4HO-xOxQ1ls4FWIVgcXfcjw3JLj2CJ_MsB8qPx/exec", start: "2027-01-08", open: "17:30", close: "20:30"};
+ const C = {form: "https://docs.google.com/forms/d/e/1FAIpQLSd9ZuLkb9t42eQ6gmCqwoFgXyxsJH_HMfHq61SJ9Is5RUcG_Q/viewform", start: "2027-01-08", open: "17:30", close: "20:30"};
 
  const $ = id => document.getElementById(id);
  const pad = n => String(n).padStart(2, "0");
