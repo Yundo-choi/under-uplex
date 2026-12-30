@@ -51,7 +51,7 @@ function setup() {
   form.setDescription(
     '매주 금요일 17:30–20:30\n' +
     '현대백화점 신촌점 U-PLEX 지하 2층 매트블랙 앞\n' +
-    '1팀 60분 · 선착순'
+    '1팀 50분 · 선착순'
   );
   form.setConfirmationMessage('예약이 완료되었습니다. 공연 10분 전까지 도착 후 현장에서 장비 사용 서약서를 작성합니다.');
   form.setCollectEmail(false);
