@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>언더유플렉스 예약</title>
-<meta name="claude:search" content="매주 금요일 한 시간씩 누구나 예약할 수 있는 오픈 DJ 부스 언더유플렉스의 안내 페이지. 운영 시간, 첫 운영일, 금요일 타임테이블, 예약 방법, 자주 묻는 질문, 위치를 보여 주고 예약 페이지로 가는 버튼이 있다. 짙은 네이비 바탕에 스트로베리 레드 로고와 버튼, 소용돌이 레코드 앞 DJ 일러스트를 쓴 클럽 포스터 느낌의 행사 페이지.">
-<meta name="description" content="매주 금요일 17:30–20:30, 현대백화점 신촌점 U-PLEX 지하 2층 매트블랙 앞 DJ 부스를 한 시간씩 누구나 예약할 수 있어요.">
+<meta name="claude:search" content="매주 금요일 50분씩 누구나 예약할 수 있는 오픈 DJ 부스 언더유플렉스의 안내 페이지. 운영 시간, 첫 운영일, 금요일 타임테이블, 예약 방법, 자주 묻는 질문, 위치를 보여 주고 예약 페이지로 가는 버튼이 있다. 짙은 네이비 바탕에 스트로베리 레드 로고와 버튼, 소용돌이 레코드 앞 DJ 일러스트를 쓴 클럽 포스터 느낌의 행사 페이지.">
+<meta name="description" content="매주 금요일 17:30–20:30, 현대백화점 신촌점 U-PLEX 지하 2층 매트블랙 앞 DJ 부스를 50분씩 누구나 예약할 수 있어요.">
 <meta property="og:title" content="언더유플렉스 · 금요일 오픈 DJ 부스">
-<meta property="og:description" content="매주 금요일, U-PLEX 지하 2층 매트블랙 앞. 한 시간씩 누구나 예약.">
+<meta property="og:description" content="매주 금요일, U-PLEX 지하 2층 매트블랙 앞. 50분씩 누구나 예약.">
 <meta property="og:type" content="website">
 <meta name="theme-color" content="#011936">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22%3E%3Ccircle cx=%2232%22 cy=%2232%22 r=%2230%22 fill=%22%23011936%22/%3E%3Ccircle cx=%2232%22 cy=%2232%22 r=%2211%22 fill=%22%23ED254E%22/%3E%3C/svg%3E">
@@ -124,8 +124,8 @@ footer{background:var(--deep);color:var(--mute);padding:28px 20px 40px;text-alig
   <div class="hero">
    <div>
     <p class="logo" aria-label="UNDER U-PLEX 언더유플렉스"><span>UNDER</span><span>U-PLEX</span></p>
-    <p class="lead">금요일 저녁, 지하 2층 부스에서<br>당신의 한 시간을 틀어 보세요.</p>
-    <ul class="meta" id="meta"><li>매주 금요일</li><li id="metaHours">시간 확정 후 안내</li><li>1시간씩</li><li>누구나</li></ul>
+    <p class="lead">금요일 저녁, 지하 2층 부스에서<br>당신의 50분을 틀어 보세요.</p>
+    <ul class="meta" id="meta"><li>매주 금요일</li><li id="metaHours">시간 확정 후 안내</li><li>50분씩</li><li>누구나</li></ul>
     <a class="cta" id="cta1" href="#" aria-disabled="true">예약 페이지 곧 열려요</a>
     <div class="note" id="note"></div>
     <a class="cancel" href="https://forms.gle/mnbpQnTaumfaC4kTA" target="_blank" rel="noopener">예약 취소하기</a>
@@ -169,13 +169,13 @@ footer{background:var(--deep);color:var(--mute);padding:28px 20px 40px;text-alig
 <section class="band deep" aria-live="polite">
  <div class="wrap first">
   <div><span class="k" id="nextlabel">다음 운영일</span><span class="day num" id="next">SOON</span></div>
-  <p>U-PLEX 지하 2층, 매트블랙 앞 DJ 부스를 금요일 저녁마다 열어요. 예약한 사람이 한 시간씩 직접 음악을 틀어요. 처음이든 활동 중이든, 장르와 경력은 묻지 않아요.</p>
+  <p>U-PLEX 지하 2층, 매트블랙 앞 DJ 부스를 금요일 저녁마다 열어요. 예약한 사람이 50분씩 직접 음악을 틀어요. 처음이든 활동 중이든, 장르와 경력은 묻지 않아요.</p>
  </div>
 </section>
 
 <section class="band">
  <div class="wrap">
-  <div class="tt-head"><h2>금요일 타임테이블</h2><span id="ttnote">한 시간씩, 한 팀</span></div>
+  <div class="tt-head"><h2>금요일 타임테이블</h2><span id="ttnote">50분 플레이, 10분 교대</span></div>
   <div id="slots"></div>
   <a class="cta" id="cta3" href="#" aria-disabled="true">예약 페이지 곧 열려요</a>
  </div>
@@ -199,7 +199,7 @@ footer{background:var(--deep);color:var(--mute);padding:28px 20px 40px;text-alig
    <li><div><b>날짜와 시간 고르기</b><p>예약 페이지에서 원하는 금요일과 시간을 골라요.</p></div></li>
    <li><div><b>정보 입력하기</b><p>이름과 연락처를 적고, 이용 서약에 동의해요.</p></div></li>
    <li><div><b>10분 전에 도착하기</b><p>공연 10분 전까지 부스에 와 주세요.</p></div></li>
-   <li><div><b>금요일에 플레이하기</b><p>예약한 시간에 한 시간 동안 틀면 돼요.</p></div></li>
+   <li><div><b>금요일에 플레이하기</b><p>50분 동안 틀고, 남은 10분 동안 다음 DJ에게 부스를 넘겨요.</p></div></li>
   </ol>
   <p class="after">한 번 예약된 시간은 목록에서 빠져요. 먼저 신청한 사람이 그 시간을 써요.</p>
   <p class="rule">선정적·음란한 가사, 욕설, 비하 표현이 담긴 곡은 틀 수 없어요.</p>
@@ -213,7 +213,7 @@ footer{background:var(--deep);color:var(--mute);padding:28px 20px 40px;text-alig
   <details><summary>장비를 가져가야 하나요?</summary><p>부스에 Pioneer DJ XDJ-RX3와 VM-80 스피커가 있어요. 헤드폰(이어폰), USB, 노트북 연결 포트 등은 직접 챙겨 와 주셔야 해요.</p></details>
   <details><summary>서약서는 어떻게 쓰나요?</summary><p>예약할 때 폼에서 이용 서약을 읽고 동의하면 돼요. 장비 사용, 공연 시간, 선곡 기준, 안전에 관한 내용이에요.</p></details>
   <details><summary>예약을 취소하려면 어떻게 하나요?</summary><p><a href="https://forms.gle/mnbpQnTaumfaC4kTA" target="_blank" rel="noopener">예약 취소 폼</a>에 예약한 날짜·시간과 연락처를 넣으면 돼요. 정보가 맞으면 바로 취소되고, 그 시간은 다른 사람이 예약할 수 있게 다시 열려요.</p></details>
-  <details><summary>둘이 같이 해도 되나요?</summary><p>네, 둘 이상이 한 시간을 나눠 B2B로 플레이해도 돼요.</p></details>
+  <details><summary>둘이 같이 해도 되나요?</summary><p>네, 둘 이상이 50분을 나눠 B2B로 플레이해도 돼요.</p></details>
   <details><summary>장르 제한이 있나요?</summary><p>장르는 자유예요. 다만 선정적·음란한 가사, 욕설, 특정인이나 집단을 비하하는 곡은 틀 수 없고, 이런 곡을 틀면 공연이 바로 중단될 수 있어요.</p></details>
   <details><summary>나이 제한이 있나요?</summary><p>만 14세 이상이면 누구나 신청할 수 있어요.</p></details>
  </div>
@@ -263,8 +263,8 @@ footer{background:var(--deep);color:var(--mute);padding:28px 20px 40px;text-alig
   const list = [];
   for (let t = o; t + 60 <= c; t += 60) list.push(t);
   $("metaHours").textContent = fmt(o) + "–" + fmt(c);
-  $("ttnote").textContent = `${list.length}타임 · 한 시간씩, 한 팀`;
-  $("slots").innerHTML = list.map((t, i) => `<div class="row"><span class="i">${pad(i+1)}</span><span class="t num">${fmt(t)}<i>–</i>${fmt(t+60)}</span><span class="x">60분 · 1팀</span></div>`).join("");
+  $("ttnote").textContent = `${list.length}타임 · 50분 플레이, 10분 교대`;
+  $("slots").innerHTML = list.map((t, i) => `<div class="row"><span class="i">${pad(i+1)}</span><span class="t num">${fmt(t)}<i>–</i>${fmt(t+50)}</span><span class="x">50분 · 1팀</span></div>`).join("");
  } else {
   $("slots").innerHTML = '<p>운영 시간이 정해지면 타임테이블이 여기에 열려요.</p>';
  }
