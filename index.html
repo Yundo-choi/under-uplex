@@ -37,7 +37,8 @@ header{background:var(--bg);overflow:hidden}
 .logo span{display:block}
 .lead{font-size:clamp(19px,2vw,22px);font-weight:600;line-height:1.5;margin:28px 0 0}
 .meta{display:flex;flex-wrap:wrap;gap:6px 18px;margin:20px 0 0;padding:0;list-style:none;font-weight:600;font-size:16px;color:var(--mute)}
-.meta li+li::before{content:"";display:inline-block;width:4px;height:4px;background:var(--s);margin-right:18px;vertical-align:middle}
+.meta .who{flex-basis:100%;color:var(--ink);font-weight:700;font-size:clamp(18px,2vw,20px)}
+.meta li+li:not(.who)::before{content:"";display:inline-block;width:4px;height:4px;background:var(--s);margin-right:18px;vertical-align:middle}
 .cta{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:58px;padding:0 32px;border-radius:2px;background:var(--s);color:#fff;font-size:18px;font-weight:700;text-decoration:none;margin-top:32px}
 .cta:hover{background:#ff3a63}
 .cta:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
@@ -52,7 +53,6 @@ header{background:var(--bg);overflow:hidden}
 .first .k{display:block;font-size:15px;font-weight:700;color:var(--s);margin-bottom:6px}
 .first .day{font-size:clamp(56px,12vw,148px);line-height:.9;white-space:nowrap}
 .first p{font-size:18px;color:var(--mute)}
-.first .who{display:block;font-size:clamp(22px,3vw,30px);font-weight:800;line-height:1.35;color:var(--ink);margin-bottom:12px}
 
 /* timetable */
 .tt-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:8px 24px;margin-bottom:24px}
@@ -126,7 +126,7 @@ footer{background:var(--deep);color:var(--mute);padding:28px 20px 40px;text-alig
    <div>
     <p class="logo" aria-label="UNDER U-PLEX 언더유플렉스"><span>UNDER</span><span>U-PLEX</span></p>
     <p class="lead">금요일 저녁, 지하 2층 부스에서<br>당신의 50분을 틀어 보세요.</p>
-    <ul class="meta" id="meta"><li>매주 금요일</li><li id="metaHours">시간 확정 후 안내</li><li>50분씩</li><li>누구나</li></ul>
+    <ul class="meta" id="meta"><li>매주 금요일</li><li id="metaHours">시간 확정 후 안내</li><li>50분씩</li><li class="who">설 무대가 없던 누구나</li></ul>
     <a class="cta" id="cta1" href="#" aria-disabled="true">예약 페이지 곧 열려요</a>
     <div class="note" id="note"></div>
     <a class="cancel" href="https://forms.gle/mnbpQnTaumfaC4kTA" target="_blank" rel="noopener">예약 취소하기</a>
@@ -170,7 +170,7 @@ footer{background:var(--deep);color:var(--mute);padding:28px 20px 40px;text-alig
 <section class="band deep" aria-live="polite">
  <div class="wrap first">
   <div><span class="k" id="nextlabel">다음 운영일</span><span class="day num" id="next">SOON</span></div>
-  <p><b class="who">매주 금요일, 설 무대가 없던 누구나.</b>U-PLEX 지하 2층, 매트블랙 앞 DJ 부스를 금요일 저녁마다 열어요. 예약한 사람이 50분씩 직접 음악을 틀어요. 처음이든 활동 중이든, 장르와 경력은 묻지 않아요.</p>
+  <p>U-PLEX 지하 2층, 매트블랙 앞 DJ 부스를 금요일 저녁마다 열어요. 예약한 사람이 50분씩 직접 음악을 틀어요. 처음이든 활동 중이든, 장르와 경력은 묻지 않아요.</p>
  </div>
 </section>
 
