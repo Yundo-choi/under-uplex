@@ -54,6 +54,12 @@ header{background:var(--bg);overflow:hidden}
 .first .day{font-size:clamp(56px,12vw,148px);line-height:.9;white-space:nowrap}
 .first p{font-size:18px;color:var(--mute)}
 
+/* space */
+.space{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center}
+.space p{font-size:18px;color:var(--mute)}
+.space p+p{margin-top:12px}
+.space img{display:block;width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;border-radius:2px;background:var(--panel)}
+
 /* timetable */
 .tt-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:8px 24px;margin-bottom:24px}
 .tt-head h2{margin:0}
@@ -108,7 +114,7 @@ footer{background:var(--deep);color:var(--mute);padding:28px 20px 40px;text-alig
 
 @media(max-width:760px){
  body{font-size:16px}
- .hero,.first,.end{grid-template-columns:minmax(0,1fr)}
+ .hero,.first,.end,.space{grid-template-columns:minmax(0,1fr)}
  .art{max-width:400px;justify-self:center;width:100%}
  .row{grid-template-columns:2.2em minmax(0,1fr)}
  .row .x{grid-column:2}
@@ -171,6 +177,17 @@ footer{background:var(--deep);color:var(--mute);padding:28px 20px 40px;text-alig
  <div class="wrap first">
   <div><span class="k" id="nextlabel">다음 운영일</span><span class="day num" id="next">SOON</span></div>
   <p>U-PLEX 지하 2층, 매트블랙 앞 DJ 부스를 금요일 저녁마다 열어요. 예약한 사람이 50분씩 직접 음악을 틀어요. 처음이든 활동 중이든, 장르와 경력은 묻지 않아요.</p>
+ </div>
+</section>
+
+<section class="band" style="border-bottom:1px solid var(--line)">
+ <div class="wrap space">
+  <div>
+   <h2>부스는 이렇게 생겼어요</h2>
+   <p>U-PLEX 지하 2층, MATTE BLACK! 기둥 아래 둥근 단 위에 부스가 있어요.</p>
+   <p>가운데 DJ 기기, 양옆에 스피커 두 대, 바닥에 조명이 놓여 있어요. 바로 옆에 앉을 자리도 있어요.</p>
+  </div>
+  <img src="https://cdn.jsdelivr.net/gh/Yundo-choi/under-uplex@3f7c8f7ef2ba5ba710f93b746f4ad3d8ffc4ff3c/assets/booth.jpg" width="960" height="1280" loading="lazy" decoding="async" alt="매트블랙 앞 둥근 단 위에 놓인 DJ 부스. 가운데 Pioneer DJ 기기와 양옆 스피커 두 대가 보인다.">
  </div>
 </section>
 
