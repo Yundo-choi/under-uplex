@@ -71,7 +71,7 @@ header{background:var(--bg);overflow:hidden}
 .row .t i{font-style:normal;color:var(--s);padding:0 .15em}
 .row .x{font-size:15px;font-weight:600;color:var(--mute)}
 
-.gear-band{border-top:1px solid var(--line)}
+.gear-band{padding-top:0}
 .gear{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
 .gear>div{background:var(--panel);border-radius:2px;padding:26px 24px}
 .gear .k{display:block;font-size:15px;font-weight:700;color:var(--s)}
@@ -180,22 +180,14 @@ footer{background:var(--deep);color:var(--mute);padding:28px 20px 40px;text-alig
  </div>
 </section>
 
-<section class="band" style="border-bottom:1px solid var(--line)">
+<section class="band">
  <div class="wrap space">
   <div>
    <h2>부스는 이렇게 생겼어요</h2>
    <p>U-PLEX 지하 2층, MATTE BLACK! 기둥 아래 둥근 단 위에 부스가 있어요.</p>
-   <p>가운데 DJ 기기, 양옆에 스피커 두 대, 바닥에 조명이 놓여 있어요. 바로 옆에 앉을 자리도 있어요.</p>
+   <p>바닥 조명이 있고, 바로 옆에 앉을 자리도 있어요. 놓여 있는 장비는 바로 아래에서 볼 수 있어요.</p>
   </div>
   <img src="https://cdn.jsdelivr.net/gh/Yundo-choi/under-uplex@3f7c8f7ef2ba5ba710f93b746f4ad3d8ffc4ff3c/assets/booth.jpg" width="960" height="1280" loading="lazy" decoding="async" alt="매트블랙 앞 둥근 단 위에 놓인 DJ 부스. 가운데 Pioneer DJ 기기와 양옆 스피커 두 대가 보인다.">
- </div>
-</section>
-
-<section class="band">
- <div class="wrap">
-  <div class="tt-head"><h2>금요일 타임테이블</h2><span id="ttnote">50분 플레이, 10분 교대</span></div>
-  <div id="slots"></div>
-  <a class="cta" id="cta3" href="#" aria-disabled="true">예약 페이지 곧 열려요</a>
  </div>
 </section>
 
@@ -207,6 +199,14 @@ footer{background:var(--deep);color:var(--mute);padding:28px 20px 40px;text-alig
    <div><span class="k">스피커</span><span class="m num">VM-80</span><span class="b">Pioneer DJ</span></div>
   </div>
   <p class="bring"><b>직접 챙겨 와 주셔야 해요</b><span>헤드폰(이어폰), USB, 노트북 연결 포트 등</span></p>
+ </div>
+</section>
+
+<section class="band" style="border-top:1px solid var(--line)">
+ <div class="wrap">
+  <div class="tt-head"><h2>금요일 타임테이블</h2><span id="ttnote">50분 플레이, 10분 교대</span></div>
+  <div id="slots"></div>
+  <a class="cta" id="cta3" href="#" aria-disabled="true">예약 페이지 곧 열려요</a>
  </div>
 </section>
 
